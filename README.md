@@ -595,3 +595,32 @@ an issue to talk about the change you'd like to make as early as possible.
   `fetch` method of an ES Module, and code generation to create and interact with Durable Objects.
 - **worker-sandbox**: a functioning Cloudflare Worker for testing features and ergonomics.
 - **worker-build**: a cross-platform build command for `workers-rs`-based projects.
+
+## WRANGLERBASE — WebMCP + Cloudflare Workers Integration
+
+A retro-futuristic spatial compute viewport demo that simulates:
+
+- Commodore-style BASIC interpreter (`Commodore Wrangler`)
+- 3D orbiting agents in a perspective canvas
+- Cloudflare Workers deployment simulation (`DEPLOY WORKERS`)
+- Live metered status (CPU / RAM / æ-TOKEN / BURN / SOVEREIGNTY)
+
+To run locally:
+
+```bash
+# just open the file in a browser
+open examples/wranglerbase-cloudflare-workers.html
+```
+
+Or serve it with Wrangler:
+
+```bash
+wrangler pages dev examples/
+```
+
+Type commands directly in the retro input field:
+
+- `AGENT SPAWN` → spawns orbiting agents
+- `DEPLOY WORKERS` → simulates full Cloudflare deployment
+- `METER` → shows current stats
+- `HELP` → command list
